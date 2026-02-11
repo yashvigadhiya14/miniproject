@@ -59,6 +59,12 @@ let sortedStore = store.slice().sort((a, b) => a.price - b.price);
 console.log("\nProducts Sorted by Price:");
 console.log(sortedStore);
 
+function applyDiscount(total, percent) {
+  return total - (total * percent) / 100;
+}
+
+console.log("Bill after discount:", applyDiscount(getBill(store), 10));
+
 
 // -------------------------------
 // 8. Generate Receipt (Mini Project Output)
